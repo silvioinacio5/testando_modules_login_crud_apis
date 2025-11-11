@@ -1,0 +1,26 @@
+<?php
+
+namespace Modules\Category\App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+// use Modules\Category\Database\Factories\CategoryFactory;
+
+class Category extends Model
+{
+    use HasFactory;
+
+    /**
+     * The attributes that are mass assignable.
+     */
+    protected $table = 'categories';
+    protected $fillable = [
+        'name',
+        'description',
+    ];
+
+    // protected static function newFactory(): CategoryFactory
+    // {
+    //     // return CategoryFactory::new();
+    // }
+}

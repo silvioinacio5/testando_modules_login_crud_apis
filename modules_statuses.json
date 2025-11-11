@@ -1,0 +1,9 @@
+{
+    "Activity": true,
+    "User": true,
+    "Department": true,
+    "Category": true,
+    "Attachment": true,
+    "Client": true,
+    "Project": true
+}
